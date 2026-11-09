@@ -1,0 +1,1 @@
+There are various standards of the c language, c89, c99 ... even some standards there were not literal standards but instead were compiler implementations before the standardization of the c language [See the Historical Context]()

@@ -1,0 +1,6 @@
+# The books listed here vary in quality when it comes to all aspects, whether it be the quality of the content, the formatting of the text, or even their brevity. The contents of all the books has not been thoroughly checked therefore the author of this wiki is not (yet) responsible for the bad practices and dead links.
+
+## Random ones found online:
+*https://little-book-of.github.io/c/
+*
+*

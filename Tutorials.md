@@ -1,6 +1,4 @@
-## This page lists tutorials that use the C language in some type of way, even if the goal of some of them is not to teach the language but rather only use the language as a tool to build the project.
-
-***
+### This page lists tutorials that use the C language in some type of way, even if the goal of some of them is not to teach the language but rather only use the language as a tool to build the project.
 
 * [Dive Into Systems](https://web.archive.org/web/20261013153734/https://diveintosystems.org/) - (Original link is down as of Nov/10/2026) - An introduction to Systems Programming that teaches C as its first objective, including a reasonable amount of exercises.
 

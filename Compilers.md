@@ -8,6 +8,15 @@ I am gonna list the different compilers that I think are relevant and link to re
 
 * [GNU C Compiler](https://gcc.gnu.org/) - The most commonly used C compiler on *nix-like environments - [View Page]()
 
+
+***
+
+
+## Compiler Extensions
+
+C Compilers usually implement extensions which are not officially part of the [C Standard](), and are usually exclusive to that compiler unless implemented by others, whether it be because those extensions are very useful (examples:[1](https://www.kernel.org/doc./htmldocs/kernel-hacking/conventions-gnu-extns.html), [2](https://maskray.me/blog/exploring-gnu-extensions-in-linux-kernel), [3](https://docs.kernel.org/process/programming-language.html#gnu-extensions)) or because the newer C Standards define those extensions as part of them.
+
+  
 Misc Links:
 https://wiki.osdev.org/Compiler
 https://wiki.osdev.org/GCC_Cross-Compiler

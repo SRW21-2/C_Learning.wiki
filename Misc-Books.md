@@ -3,5 +3,6 @@
 ***
 
 ### Random ones found online:
-* https://little-book-of.github.io/c/ - Ok book as a starter(not checked)
+* https://little-book-of.github.io/c/ - OK book as a starter(not checked)
 * https://github.com/codr7/hacktical-c - Learn C through more advanced topics not usually covered in introductory books
+* https://github.com/jflaherty/ptrtut13 - Tutorial on Pointers and Arrays in C

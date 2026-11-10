@@ -7,3 +7,6 @@
 I am gonna list the different compilers that I think are relevant and link to resources about them, whether written by yours truly or just their official source.
 
 * [GNU C Compiler](https://gcc.gnu.org/) - The most commonly used C compiler on *nix-like environments - [View Page]()
+
+Misc Links:
+https://wiki.osdev.org/Compiler

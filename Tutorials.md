@@ -6,4 +6,4 @@
 
 * [Kilo](https://viewsourcecode.org/snaptoken/kilo/) - Tutorial on how to build a text editor, based on [this](https://github.com/antirez/kilo) project, that happens to be by the same guy who created the [Redis](https://github.com/antirez/redis) database [("Official Repo")](https://github.com/redis/redis).
 
-*[CS50](https://www.edx.org/cs50) - Harvard's free online course on Computer Science that happens to teach C.
+* [CS50](https://www.edx.org/cs50) - Harvard's free online course on Computer Science that happens to teach C.

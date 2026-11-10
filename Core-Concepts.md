@@ -5,4 +5,4 @@ The actual written part of the C language consist of various elements:
 * [Preprocessor Directives]()
 * [Literals]()
 * [Strings]()
-* [Inline Assembly](https://github.com/SRW21-2/C_Learning/wiki/Inline-Assembly)
+* [Inline Assembly](https://github.com/SRW21-2/C_Learning/wiki/Inline-Assembly)*

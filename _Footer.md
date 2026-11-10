@@ -1,0 +1,1 @@
+*Inline assembly is not an official part of any official C standard and is always an extension that varies between implementations/compilers. See 

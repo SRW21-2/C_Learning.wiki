@@ -4,5 +4,6 @@
 
 [Click here to see a (relatively) updated list of compiler features implemented](https://en.cppreference.com/c/compiler_support)
 
-### There are about 3 C compilers that are 
- 
+I am gonna list the different compilers that I think are relevant and link to resources about them, whether written by yours truly or just their official source.
+
+* [GNU C Compiler](https://gcc.gnu.org/) - The most commonly used C compiler on *nix-like environments - [View Page]()

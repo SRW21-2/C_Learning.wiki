@@ -13,7 +13,7 @@ It includes the relevant software projects:
 
 
 Choose a software license Websites:
-https://flaviocopes.com/tools/license-chooser/
-https://choosealicense.com/licenses/
-https://choosealicense.com/
-https://ufal.github.io/public-license-selector/
+* https://flaviocopes.com/tools/license-chooser/
+* https://choosealicense.com/licenses/
+* https://choosealicense.com/
+* https://ufal.github.io/public-license-selector/

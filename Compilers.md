@@ -10,3 +10,4 @@ I am gonna list the different compilers that I think are relevant and link to re
 
 Misc Links:
 https://wiki.osdev.org/Compiler
+https://wiki.osdev.org/GCC_Cross-Compiler

@@ -4,3 +4,4 @@ The actual written part of the C language consist of various elements:
 * [Functions]()
 * [Preprocessor Directives]()
 * [Literals]()
+* [Strings]()

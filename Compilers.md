@@ -1,4 +1,4 @@
-### There are various compilers for the C language, whether it be some small project that only covers some features of the oldest [standards]() features 
+### There are various compilers for the C language, whether it be some small project that only covers some features of the oldest [standards](https://github.com/SRW21-2/C_Learning/wiki/Language-Standards) features 
 
 ### Therefore I will make the distinction between the fully featured compilers that include most stuff like optimization, and the more smaller, hobbyist projects.
 

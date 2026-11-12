@@ -24,7 +24,7 @@ C Compilers usually implement extensions which are not officially part of the [C
 ### Cross Compiler
 Cross Compilers are important to compile programs for different platforms, since the compiler that is in use is usually only going to target the platform currently in use. Example of the -v command on GCC on a Linux system running on an x86-64 processor: x86_64-pc-linux-gnu | Same example of a GCC Cross-Compiler on Linux on an x86-64 CPU: x86_64-w64-mingw32-gcc.
 
-[More on Cross-Compilers](https://github.com/SRW21-2/C_Learning/wiki/Cross-Compilers)
+[>>More on Cross-Compilers<<](https://github.com/SRW21-2/C_Learning/wiki/Cross-Compilers)
 
 Misc Links:
 https://wiki.osdev.org/Compiler

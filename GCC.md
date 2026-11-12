@@ -1,1 +1,2 @@
-https://gcc.gnu.org/onlinedocs/gcc-12.2.0/gcc/C-Extensions.html
+* OSDev wiki GCC page - https://wiki.osdev.org/GCC <- Read this!
+* GCC official Documentation - https://gcc.gnu.org/onlinedocs/

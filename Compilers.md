@@ -1,6 +1,6 @@
-### There are various compilers for the C language, whether it be some small project that only covers some features of the oldest [standards'](https://github.com/SRW21-2/C_Learning/wiki/Language-Standards) features.
+### There are various compilers for the C language, including both smaller projects that only cover some features of the oldest [standards'](https://github.com/SRW21-2/C_Learning/wiki/Language-Standards) or nearly everything the standards demand and even more compiler specific features.
 
-### Therefore I will make the distinction between the fully featured compilers that include most stuff like optimization and more features like compiler extensions [(GCC](https://github.com/SRW21-2/C_Learning/wiki/GCC) and [Clang)](), and the more smaller, hobbyist projects.
+### Therefore I will make the distinction between the fully featured compilers that include most stuff like optimization and more features like compiler extensions [(GCC](https://github.com/SRW21-2/C_Learning/wiki/GCC) and [Clang)](https://github.com/SRW21-2/C_Learning/wiki/Clang), and the smaller, hobbyist projects.
 
 [Click here to see a (relatively) updated list of compiler features implemented](https://en.cppreference.com/c/compiler_support)
 

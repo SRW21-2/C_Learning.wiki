@@ -19,7 +19,7 @@ I am gonna list the different compilers that I think are relevant and link to re
 
 ## Compiler Extensions
 
-C Compilers usually implement extensions which are not officially part of the [C Standard](), and are usually exclusive to that compiler unless implemented by others, whether it be because those extensions are very useful (examples: [1](https://www.kernel.org/doc./htmldocs/kernel-hacking/conventions-gnu-extns.html), [2](https://maskray.me/blog/exploring-gnu-extensions-in-linux-kernel), [3](https://docs.kernel.org/process/programming-language.html#gnu-extensions), [4](https://sergioprado.blog/gcc-extensions-to-the-c-language/)) or because the newer C Standards define those extensions as part of them.
+C Compilers usually implement extensions which are not officially part of the [C Standard](https://github.com/SRW21-2/C_Learning/wiki/Language-Standards), and are usually exclusive to that compiler unless implemented by others, whether it be because those extensions are very useful (examples: [1](https://www.kernel.org/doc./htmldocs/kernel-hacking/conventions-gnu-extns.html), [2](https://maskray.me/blog/exploring-gnu-extensions-in-linux-kernel), [3](https://docs.kernel.org/process/programming-language.html#gnu-extensions), [4](https://sergioprado.blog/gcc-extensions-to-the-c-language/)) or because the newer C Standards define those extensions as part of them.
 
 ### Cross Compiler
 Cross Compilers are important to compile programs on different platforms, since the compiler used is usually only going to target the platform currently in use. Example of the -v command on GCC on a Linux system running on an x86-64 processor: x86_64-pc-linux-gnu | Same example of a GCC Cross-Compiler on Linux on an x86-64 CPU: x86_64-w64-mingw32-gcc

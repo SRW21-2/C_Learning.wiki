@@ -10,7 +10,7 @@ I am gonna list the different compilers that I think are relevant and link to re
 
 * [Clang](https://clang.llvm.org/) - Another compiler that is very common on *nix-like environments - [View Page]()
 
-* [Fil-C](https://fil-c.org/) - A compiler, based on clang 20, that is not very commonly used by most programmers but that has a very interesting proposition: "Fil-C is a fanatically compatible memory-safe implementation of C and C++." - [View Page]()
+* [Fil-C](https://fil-c.org/) - A compiler, based on Clang 20, that is not very commonly used by most programmers but that has a very interesting proposition: "Fil-C is a fanatically compatible memory-safe implementation of C and C++." - [View Page]()
 
 * [TCC](https://bellard.org/tcc/) - A smaller implementation of the C language - [View Page]() 
 

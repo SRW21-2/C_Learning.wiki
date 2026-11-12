@@ -4,10 +4,15 @@
 
 [Click here to see a (relatively) updated list of compiler features implemented](https://en.cppreference.com/c/compiler_support)
 
-I am gonna list the different compilers that I think are relevant and link to resources about them, whether written by yours truly or just their official source.
+I am gonna list the different compilers that I think are relevant and link to resources about them, whether written by me or just their official source.
 
 * [GNU C Compiler](https://gcc.gnu.org/) - The most commonly used C compiler on *nix-like environments - [View Page]()
 
+* [Clang](https://clang.llvm.org/) - Another compiler that is very common on *nix-like environments - [View Page]()
+
+* [Fil-C](https://fil-c.org/) - A compiler, based on clang 20, that is not very commonly used by most programmers but that has a very interesting proposition: "Fil-C is a fanatically compatible memory-safe implementation of C and C++." - [View Page]()
+
+* [TCC](https://bellard.org/tcc/) - A smaller implementation of the C language - [View Page]() 
 
 ***
 

@@ -7,7 +7,7 @@
 ## User Interface Libraries:
 
 **What is immediate-mode? How does it differ from retained-mode?**
-* The two main paradigms of UI rendering of desktop applications, on which immediate-mode, on a very basic level, is when the entire UI is redrawn every frame of the program, and retain-mode is a way to separate the different UI elements as objects and modifies them whenever needed.(Very simplistic and inaccurate explanation, see: [1](https://en.wikipedia.org/wiki/Immediate_mode_(computer_graphics)) [2](https://en.wikipedia.org/wiki/Retained_mode) [3(Windows-specific)](https://learn.microsoft.com/en-us/windows/win32/learnwin32/retained-mode-versus-immediate-mode)).
+* The two main paradigms of UI rendering of desktop applications, on which immediate-mode, on a very basic level, is when the entire UI is redrawn every frame of the program, and retain-mode is a way to separate the different UI elements as objects and modifies them whenever needed.(Very simplistic and inaccurate explanation, see: [1](https://oandre.gal/concepts/immediate-mode-vs-retained-mode/) [2](https://en.wikipedia.org/wiki/Immediate_mode_(computer_graphics)) [3](https://en.wikipedia.org/wiki/Retained_mode) [4(Windows-specific)](https://learn.microsoft.com/en-us/windows/win32/learnwin32/retained-mode-versus-immediate-mode)).
 
 ### Immediate-mode
 * [Nuklear](https://github.com/Immediate-Mode-UI/Nuklear) - C89 Immediate-mode graphical user interface library, [documentation](https://immediate-mode-ui.github.io/Nuklear/)

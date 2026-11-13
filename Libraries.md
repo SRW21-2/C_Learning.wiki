@@ -1,1 +1,1 @@
-[Raylib](https://www.raylib.com/)
+[Raylib](https://www.raylib.com/) - C99 Library used mostly by game developers but with a lot of features for nearly anything desktop UI, audio, input handling, 3D Rendering, etc. [(see practical examples)](https://www.raylib.com/examples.html)

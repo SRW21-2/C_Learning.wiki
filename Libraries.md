@@ -13,4 +13,4 @@
 * [Nuklear](https://github.com/Immediate-Mode-UI/Nuklear) - C89 Immediate-mode graphical user interface library, [documentation](https://immediate-mode-ui.github.io/Nuklear/)
 
 ### Retained-mode
-* [Clay](https://github.com/nicbarker/clay) - C89 
+* [Clay](https://github.com/nicbarker/clay) - C89 Retained-mode Layout library which makes it like CSS in C for GUI development. [Video by the author explaining how it work](https://www.youtube.com/watch?v=DYWTw19_8r4)

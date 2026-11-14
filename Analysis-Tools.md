@@ -1,2 +1,2 @@
 * [Valgrind](https://valgrind.org/) - Instrumentation framework for building dynamic analysis tools. 
-* [ASAN](https://github.com/google/sanitizers/) - Memory error detector
+* [ASAN](https://github.com/google/sanitizers/) - Memory error detector, like a more modern version of Valgrind for memory sanitization.

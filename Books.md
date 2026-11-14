@@ -6,3 +6,6 @@ About the Language:
 * [The C Book](https://publications.gbdirect.co.uk/c_book/) - Mike Banahan, Declan Brady and Mark Doran - [C99](https://github.com/SRW21-2/C_Learning/wiki/Language-Standards)
 
 * [Modern C - 3rd Edition](https://gustedt.gitlabpages.inria.fr/modern-c/) - [Jens Gustedt](https://gustedt.wordpress.com/) - [C23](https://github.com/SRW21-2/C_Learning/wiki/Language-Standards)
+
+About Pointers:
+* [A tutorial on pointers and arrays in C](https://sites.cs.ucsb.edu/~mikec/cs16/misc/ptrtut12/pointers.htm)

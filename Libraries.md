@@ -11,5 +11,5 @@
 
 ### Immediate-mode
 * [Nuklear](https://github.com/Immediate-Mode-UI/Nuklear) - C89 Immediate-mode graphical user interface library, [documentation](https://immediate-mode-ui.github.io/Nuklear/)
-* [Clay](https://github.com/nicbarker/clay) - C89 Immediate-mode [(with retained-mode capabilities)](https://github.com/nicbarker/clay#retained-mode-rendering) Layout library which is like CSS in C for desktop programs GUI development. [Video by the author explaining how it work](https://www.youtube.com/watch?v=DYWTw19_8r4)
+* [Clay](https://github.com/nicbarker/clay) - C89 Immediate-mode [(with retained-mode capabilities)](https://github.com/nicbarker/clay#retained-mode-rendering) Layout library which is like CSS in C for desktop programs GUI development, can be used with [raylib](https://github.com/nicbarker/clay/tree/main/examples/SDL3-simple-demo) and [SDL](https://github.com/nicbarker/clay/tree/main/examples/SDL3-simple-demo) as rendering libraries. [Video by the author explaining how it work](https://www.youtube.com/watch?v=DYWTw19_8r4)
 ### Retained-mode

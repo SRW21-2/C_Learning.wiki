@@ -1,0 +1,1 @@
+https://github.com/caramelomartins/awesome-linters#cc

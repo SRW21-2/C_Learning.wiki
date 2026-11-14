@@ -2,4 +2,6 @@
 
 * [GDB](https://sourceware.org/gdb/) - The GNU debugger
 * [LLDB](https://lldb.llvm.org/) - The LLVM debugger
+  [Comparison of the two](https://aaronbloomfield.github.io/pdr/docs/gdb_vs_lldb.html)
+
 * [RAD Debugger](https://github.com/EpicGames/raddebugger) - The RAD Project's debugger

@@ -1,5 +1,5 @@
 ## C standard library:
-### The C standard library, also referred to as libc, is a library defined by the C ISO Standards, which means that there are different implementations of the "same" library [(see header files)](https://en.cppreference.com/c/header) like:
+** The C standard library, also referred to as libc, is a library defined by the C ISO Standards, which means that there are different implementations of the "same" library [(see header files)](https://en.cppreference.com/c/header) like: **
 - [GNU C Library](https://sourceware.org/glibc/) - GNU's implementation of libc, relatively complete
 
 

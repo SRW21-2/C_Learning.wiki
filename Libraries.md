@@ -1,3 +1,7 @@
+## C standard library: t
+
+
+
 ## General Purpose Libraries:
 
 * [raylib](https://www.raylib.com/) - C99 [(See other language bindings)](https://github.com/raysan5/raylib/blob/master/BINDINGS.md) Library used mostly by game developers but with a lot of features [(see external libraries used by raylib)](https://github.com/raysan5/raylib/tree/master/src/external) for nearly anything desktop program-related like UI, audio, input handling, 3D Rendering, etc. [(see practical examples 1)](https://www.raylib.com/examples.html) [(2)](https://github.com/raysan5/raylib/tree/master/examples), even if your objective is to create a window with relative ease, this might be a good library for you.

@@ -14,4 +14,4 @@ x86-64 Assemblers:
 * https://github.com/mschwartz/assembly-tutorial - Small introduction to x86-64 Assembly.
 * https://github.com/0xAX/asm - A small tutorial on x86-64 assembly showing different features, like calling C functions.
 * https://tldp.org/HOWTO/Assembly-HOWTO/index.html - Old Linux x86 Assembly tutorial.
-* https://0xinfection.xyz/reversing/ - Tutorial on Reverse Engineering that teaches x86, ARM-32, x86-64, ARM-64 and Pico Assembly in that order.
+* https://0xinfection.xyz/reversing/ - Tutorial on Reverse Engineering that focuses on teaching x86, ARM-32, x86-64, ARM-64 and Pico Assembly in that order, specifically for OSes using the Linux kernel, but useful for other OS targets.

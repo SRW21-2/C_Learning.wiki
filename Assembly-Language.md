@@ -10,6 +10,7 @@ x86-64 Assemblers:
 
 ## Resources:
 * https://wiki.osdev.org/Assembly - Explanation of what an assembly language is.
+* https://wiki.osdev.org/Which_assembler_should_I_use%3F(x86) - Some recommendations on choosing an assembler for x86.
 * https://github.com/mschwartz/assembly-tutorial - Small introduction to x86-64 Assembly.
 * https://github.com/0xAX/asm - A small tutorial on x86-64 assembly showing different features, like calling C functions.
 * https://tldp.org/HOWTO/Assembly-HOWTO/index.html - Old Linux x86 Assembly tutorial.

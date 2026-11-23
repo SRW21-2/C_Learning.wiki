@@ -5,10 +5,10 @@ Machine code is generally generated from an assembly language, since writing 0s 
 ### 
 
 
-x86-64 Languages:
-* [NASM](https://www.nasm.us/) - x86-64 Assembler 
-* [GAS]()
-* [MASM](https://learn.microsoft.com/en-us/cpp/assembler/masm/masm-for-x64-ml64-exe?view=msvc-170) - Microsoft's Assembler for Windows
+x86-64 Assemblers:
+* [NASM](https://www.nasm.us/) - x86-64 Assembler, uses intel syntax by default and is most likely the most directly used assembler for x86-64.
+* [GAS](https://sourceware.org/binutils/docs/as/) - Part of the GNU Binutils, it is a family of assemblers for multiple architectures(including x86-64), and is the default machine code generator of [GCC](https://github.com/SRW21-2/C_Learning/wiki/GCC).
+* [MASM](https://learn.microsoft.com/en-us/cpp/assembler/masm/masm-for-x64-ml64-exe?view=msvc-170) - Microsoft's x86-64 Assembler for Windows.
 
 
 ## Resources:

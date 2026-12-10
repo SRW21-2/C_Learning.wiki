@@ -1,1 +1,0 @@
-* An enum is a way to aggregate various variables of the same data type on data structure.
